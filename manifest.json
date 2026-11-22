@@ -1,8 +1,8 @@
 {
-  "version": "1.0.168",
-  "tag": "lyriusrp-1.0.168",
-  "url": "https://github.com/Singapura7/lyrius-client-updates/releases/download/lyriusrp-1.0.168/Lyrius-RP-Made-It-1.0.168-PLAYERS-CPM-SIGNED.jar",
-  "sha256": "b676815266836ea2cae1e884dd2e39080311e5b288780ac8123ad6fd8da265b0",
-  "file": "Lyrius-RP-Made-It-1.0.168-PLAYERS-CPM-SIGNED.jar",
-  "notes": "Atualização Necessária para entrar no servidor após o reinicio. Lembre-se também do voice chat novo!."
+  "version": "1.0.169",
+  "tag": "lyriusrp-1.0.169",
+  "url": "https://github.com/Singapura7/lyrius-client-updates/releases/download/lyriusrp-1.0.169/Lyrius-RP-Made-It-1.0.169-PLAYERS-CPM-SIGNED.jar",
+  "sha256": "9962f8f441a18041b045dab136606a8bcbb8ee9f1fe2b725c25454f1df165fd4",
+  "file": "Lyrius-RP-Made-It-1.0.169-PLAYERS-CPM-SIGNED.jar",
+  "notes": "Atualização de funcionamento."
 }
