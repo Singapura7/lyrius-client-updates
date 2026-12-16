@@ -1,8 +1,8 @@
 {
-  "version": "1.0.169",
-  "tag": "lyriusrp-1.0.169",
-  "url": "https://github.com/Singapura7/lyrius-client-updates/releases/download/lyriusrp-1.0.169/Lyrius-RP-Made-It-1.0.169-PLAYERS-CPM-SIGNED.jar",
-  "sha256": "9962f8f441a18041b045dab136606a8bcbb8ee9f1fe2b725c25454f1df165fd4",
-  "file": "Lyrius-RP-Made-It-1.0.169-PLAYERS-CPM-SIGNED.jar",
-  "notes": "Atualização de funcionamento."
+  "version": "1.0.186",
+  "tag": "lyriusrp-1.0.186",
+  "url": "https://github.com/Singapura7/lyrius-client-updates/releases/download/lyriusrp-1.0.186/Lyrius-RP-Made-It-1.0.186-PLAYERS-SIGNED.jar",
+  "sha256": "9764cc6f10bd7573f78bb793794b8b61c554ed41459741b81c224fe8e99edba1",
+  "file": "Lyrius-RP-Made-It-1.0.186-PLAYERS-SIGNED.jar",
+  "notes": "Atualização do Lyrius RP Made It de 1.0.169 para 1.0.186."
 }
