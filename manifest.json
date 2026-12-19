@@ -1,8 +1,8 @@
 {
-  "version": "1.0.187",
-  "tag": "lyriusrp-1.0.187",
-  "url": "https://github.com/Singapura7/lyrius-client-updates/releases/download/lyriusrp-1.0.187/Lyrius-RP-Made-It-1.0.187-PLAYERS-SIGNED.jar",
-  "sha256": "c9d792afbedb94af4e7cce79126454b33fd0110398f9b8b10afa898dbb816e3d",
-  "file": "Lyrius-RP-Made-It-1.0.187-PLAYERS-SIGNED.jar",
-  "notes": "Corrige o aviso de atualização repetido ao trocar de ilha."
+  "version": "1.0.189",
+  "tag": "lyriusrp-1.0.189",
+  "url": "https://github.com/Singapura7/lyrius-client-updates/releases/download/lyriusrp-1.0.189/Lyrius-RP-Made-It-1.0.189-PLAYERS-SIGNED.jar",
+  "sha256": "2f6f3c7568f8aa7edb5ec6051f65443b7c865d743da624e5f9a1899913089afe",
+  "file": "Lyrius-RP-Made-It-1.0.189-PLAYERS-SIGNED.jar",
+  "notes": "Atualiza o Lyrius RP Made It para 1.0.189."
 }
